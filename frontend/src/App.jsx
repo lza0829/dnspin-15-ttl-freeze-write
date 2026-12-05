@@ -8,9 +8,11 @@ import 寿期扫 from "./pages/寿期扫.jsx";
 import 权威源 from "./pages/权威源.jsx";
 import 命中账 from "./pages/命中账.jsx";
 import 析核对 from "./pages/析核对.jsx";
+import 投毒冲刷 from "./pages/投毒冲刷.jsx";
 
 const 链 = [
   ["/", "析情屏"],
+  ["/投毒冲刷", "投毒冲刷"],
   ["/问询池", "问询池"],
   ["/正缓存格", "正缓存格"],
   ["/负缓存格", "负缓存格"],
@@ -34,6 +36,7 @@ export default function App() {
       <main className="主">
         <Routes>
           <Route path="/" element={<析情屏 />} />
+          <Route path="/投毒冲刷" element={<投毒冲刷 />} />
           <Route path="/问询池" element={<问询池 />} />
           <Route path="/正缓存格" element={<正缓存格 />} />
           <Route path="/负缓存格" element={<负缓存格 />} />

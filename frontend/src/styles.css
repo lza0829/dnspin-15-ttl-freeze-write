@@ -100,3 +100,30 @@ th { color: var(--青); font-weight: 700; background: rgba(15,92,90,0.06); }
   .壳 { grid-template-columns: 1fr; }
   .轨 { flex-direction: row; flex-wrap: wrap; }
 }
+
+/* 投毒冲刷作用域页 */
+.间距 { margin-top: 1.1rem; }
+h3 { font-family: "Fraunces", Georgia, serif; font-size: 1.05rem; color: var(--青); margin: 1.2rem 0 0.55rem; }
+code { background: rgba(15,92,90,0.08); border: 1px solid var(--线); border-radius: 4px; padding: 0.05rem 0.3rem; font-size: 0.88em; }
+.表单 { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.7rem 0.9rem; margin-bottom: 0.9rem; }
+.表单 label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.82rem; font-weight: 600; color: var(--青); }
+.表单 label.宽 { grid-column: span 2; }
+.表单 label.勾选 { flex-direction: row; align-items: center; gap: 0.45rem; justify-content: flex-start; align-self: end; padding-bottom: 0.5rem; }
+.表单 input, .表单 select {
+  font: inherit; color: var(--墨); background: #fff;
+  border: 1px solid var(--线); border-radius: 7px; padding: 0.45rem 0.6rem;
+}
+.表单 input:focus, .表单 select:focus { outline: 2px solid rgba(23,128,124,0.35); border-color: var(--青亮); }
+.牌绿, .牌红 { display: inline-block; border-radius: 6px; padding: 0.12rem 0.5rem; font-size: 0.85rem; font-weight: 700; white-space: nowrap; }
+.牌绿 { background: rgba(23,128,124,0.14); color: #0c5a4a; border: 1px solid rgba(15,92,90,0.4); }
+.牌红 { background: rgba(163,59,42,0.12); color: var(--危); border: 1px solid rgba(163,59,42,0.45); }
+.牌绿.大块, .牌红.大块 { display: block; padding: 0.55rem 0.8rem; margin-bottom: 0.7rem; font-size: 0.95rem; }
+.徽 li.灯绿 { border-color: rgba(15,92,90,0.45); }
+.徽 li.灯绿 b { color: #0c5a4a; }
+.徽 li.灯红 { border-color: rgba(163,59,42,0.5); background: rgba(163,59,42,0.08); }
+.徽 li.灯红 b { color: var(--危); }
+.回执 {
+  background: rgba(15,92,90,0.07); border: 1px solid rgba(15,92,90,0.35);
+  border-radius: 8px; padding: 0.6rem 0.8rem; font-size: 0.9rem; margin-bottom: 0.9rem;
+  word-break: break-all;
+}
